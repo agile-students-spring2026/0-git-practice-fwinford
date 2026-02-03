@@ -10,3 +10,7 @@ What attracts me most is its focus on **memory safety without garbage collection
 The survey also highlights the growing adoption in infrastructure, blockchain, and game development, which aligns with where I want to focus my career.
 
 (kaiyuan wu/  qiexian-mf)
+
+##### faith winford
+
+i find this interesting because it shows how developers are actually feeling about ai tools in their day to day work. even though more people are using ai to write and review code, many still do not fully trust it and prefer human support for complex problems. that tension between efficiency and skepticism stands out to me, especially as someone who uses these tools.
